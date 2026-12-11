@@ -134,29 +134,20 @@ to look, and why the change is worth it.
 
 Write the note in English, like everything else in this repository.
 
-### When
+### When and where
 
 While you prepare the pull request, before you open it. The note covers everything the branch
-carries: the commits since `origin/main` and anything not yet committed in the worktree. Collect
-it with `git log --reverse --format='=== %h %s%n%b' origin/main..HEAD`,
-`git diff --name-status origin/main...HEAD`, `git status --short` and `git diff HEAD`.
+carries, including what is not committed yet.
 
-### Where
-
-`Releases/<YYYY-MM-DD>-pr-<number>-<topic>.md`.
-
-The date is the day you write the note, not the day it merges: the merge has not happened yet.
-Without an open pull request, use the branch name in place of `pr-<number>` and rename the file
-once the pull request exists.
+Save it as `Releases/<YYYY-MM-DD>-pr-<number>-<topic>.md`. The date is the day you write the note,
+not the day it merges: the merge has not happened yet. Without an open pull request, use the
+branch name in place of `pr-<number>` and rename the file once the pull request exists.
 
 ### What goes in
 
 Each changed file belongs to something a reader sees. The table at the end of this section says
-how that mapping works here.
-
-Leave out of the note anything the reader does not see. That list is specific to this repository
-and is at the end of this section. Tests, build configuration, dependency bumps and refactors with
-no change in behavior are always out.
+how that mapping works here, and which files are left out because no reader sees them. Tests,
+build configuration, dependency bumps and refactors with no change in behavior are always out.
 
 What a reader does see but that belongs to no single page goes in a list right after the summary,
 one line each, said as what someone notices. Never the name of a component, a file, a tool or a
@@ -166,6 +157,10 @@ A change that reaches many things at once (a template, a shared component, a fie
 gained) gets one section, with one example; the sections that follow say only what is particular
 to each.
 
+Where the project publishes pages on the web, every page you name is a link to its production URL,
+never a bare route (`/clients`), a pattern (`/clients/<slug>`) or a repository path: those turn
+into links to files, which lead nowhere.
+
 ### Structure
 
 Headings nest by meaning and never skip a level:
@@ -173,12 +168,15 @@ Headings nest by meaning and never skip a level:
     # Release: <what the PR does, in one line>
 
     ## Summary
-    ## <the site-wide list, named at the end of this section>
+    ## <the project-wide list, named at the end of this section>
     ## <group>
     ### <page or surface name>
 
-A label inside a section is a bold paragraph, not a heading, and a heading is never bold text
-standing alone. Each section reads exactly in this form, with these labels verbatim:
+The summary is one short paragraph on how the product is better after this pull request, then
+three to six bullets, one per improvement a reader notices, each naming where to see it.
+
+A label inside a section is a bold paragraph, not a heading. Each section reads exactly in this
+form, with these labels verbatim:
 
     ### <page or surface name>
 
@@ -191,35 +189,20 @@ standing alone. Each section reads exactly in this form, with these labels verba
     **Why this matters to Vinta:** <one or two sentences: the business reason — trust, the
     healthcare and Medplum positioning, search, conversion, accuracy, confidentiality>
 
-The summary is one short paragraph on how the product is better after this pull request, then
-three to six bullets, one per improvement a reader notices, each naming where to see it. It leads
-with what is new to the eye before corrections and copy.
-
 When the branch deliberately leaves something out of the note, close with one line so the reader
 knows it was not forgotten:
 
     Changes with no effect for users, left out of this note: ...
 
-### Links
-
-Every page named anywhere in the text is a link to its production URL, never a bare route
-(`/clients`), a pattern (`/clients/<slug>`), a repository path or a link to a file: those turn
-into links to files in the repository, which lead nowhere.
-
-### Before you open the pull request
-
-- `grep -n '^#' Releases/<file>` prints the outline: one `#`, then `##` and `###` only, every
-  `###` under a group, no level skipped.
-- `grep -nE '(^|[^a-zA-Z0-9./:\[(-])/[a-z][a-z0-9/_-]*' Releases/<file>` prints nothing.
-- Every URL in the note is a route the branch builds.
-- Run the project formatter on the file, then read the note once as someone from Sales would.
+Then read the note once, as someone from Sales would.
 
 ### What a changed file maps to
 
 There are no visitors and no URLs here. The reader is someone on the team who builds decks with
 this repository, and what they see is a slide template, a command they run, the deck they publish,
 and what the agent does when they ask for a deck. Each section carries **Where to look:** — a
-command and a screen — in place of **URL:**.
+command and a screen — in place of **URL:**, and the rule about linking production URLs does not
+apply here, since nothing in this repository is published as a web page.
 
 | Changed file                                                                                                                                                   | What the reader sees                                                                           |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
