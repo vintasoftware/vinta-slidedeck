@@ -1,5 +1,7 @@
 # Release: contributing a sample now carries its release note
 
+[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 4 commits.
+
 ## Summary
 
 The repository asks every pull request to carry its own release note, and it tells the agent to

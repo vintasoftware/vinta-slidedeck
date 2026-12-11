@@ -169,13 +169,21 @@ Headings nest by meaning and never skip a level:
 
     # Release: <what the PR does, in one line>
 
+    [Pull request #<number>](<link>), branch `<branch>`, <n> commits.
+
     ## Summary
     ## <the project-wide list, named at the end of this section>
     ## <group>
     ### <page or surface name>
 
-The summary is one short paragraph on how the product is better after this pull request, then
-three to six bullets, one per improvement a reader notices, each naming where to see it.
+The line under the title is one line and carries the pull request: the link with its number, the
+branch in code, and how many commits. Keep it to that shape: it is what a reader follows back to
+the change.
+
+The summary is one short paragraph on how the product is better after this pull request, then one
+bullet per improvement a reader notices, each naming where to see it, up to six. The number
+follows the change: a pull request with one point gets one bullet, and padding to reach three is
+worse than a short list.
 
 A label inside a section is a bold paragraph, not a heading. Each section reads exactly in this
 form, with these labels verbatim:
