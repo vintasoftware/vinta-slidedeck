@@ -78,7 +78,8 @@ from `src/components/tokens.css`), color by semantic role, text scale and compos
    `src/samples/<Name>.stories.tsx` (title `Samples/<Name>`), with every client name, logo, client image, person,
    contact, price, real number, date and internal project name replaced by fictional content (never PHI; team photos
    only per §8). Keep the structure and pattern choices, show the user what changed, then open a PR from a new branch
-   off `main` with only the sample. Steps in the `create-deck` skill.
+   off `main` with only the sample and its release note. Steps in the `create-deck` skill. Write that note on
+   the same branch before you open the PR, as "Release notes" below explains.
 
 Typical sales deck sequence (site look): `SlideCover` → `SlideAgenda` → `SlideStoryStats` (who we are) →
 `SlideIconCards` (what we heard) → `SlideVsTable` / `SlideServiceMenu` (why us, what we do) → `SlideStepPath` +
@@ -128,7 +129,8 @@ for team slides only, and a team photo is **never** paired with a client's name 
 
 ## Release notes
 
-Every pull request carries its own release note, written on the same branch and merged with it.
+Every pull request that changes something a reader sees carries its own release note, written
+on the same branch and merged with it.
 The note is for the whole team, most of whom will not read the diff: it says what changed, where
 to look, and why the change is worth it.
 
@@ -150,6 +152,9 @@ section say how that mapping works here, and which files are left out because no
 them. Tests, build configuration, dependency bumps and refactors with no change in behavior are
 always out.
 
+When everything a pull request changes is on that list, it carries no note. Say so in one line
+in the pull request body, so the absence is a decision and not an oversight.
+
 What a reader does see but that belongs to no single page goes in a list right after the summary,
 one line each, said as what someone notices. Never the name of a component, a file, a tool or a
 policy.
@@ -168,13 +173,20 @@ Headings nest by meaning and never skip a level:
 
     # Release: <what the PR does, in one line>
 
+    [Pull request #<number>](<link>), branch `<branch>`.
+
     ## Summary
     ## <the project-wide list, named at the end of this section>
     ## <group>
     ### <page or surface name>
 
-The summary is one short paragraph on how the product is better after this pull request, then
-three to six bullets, one per improvement a reader notices, each naming where to see it.
+The line under the title is one line and carries the pull request: the link with its number and
+the branch in code. Keep it to that shape: it is what a reader follows back to the change.
+
+The summary is one short paragraph on how the product is better after this pull request, then one
+bullet per improvement a reader notices, each naming where to see it, up to six. The number
+follows the change: a pull request with one point gets one bullet, and padding to reach three is
+worse than a short list.
 
 A label inside a section is a bold paragraph, not a heading. Each section reads exactly in this
 form, with these labels verbatim:

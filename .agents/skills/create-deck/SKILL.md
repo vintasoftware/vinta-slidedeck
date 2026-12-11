@@ -151,8 +151,9 @@ repository: work in a checkout of the template (clone it next to this one if the
 3. Copy any images the sample needs that the template doesn't have (anonymized ones only), then `npx tsc -b` and
    check the new slides at `/samples` in the template.
 4. Show the user a short list of what was replaced and get an OK.
-5. In the template checkout: new branch off `main`, commit only the sample (and its images), push and open a PR
-   against `vintasoftware/vinta-slidedeck`. Hand over the PR link.
+5. In the template checkout: new branch off `main`, commit only the sample (and its images) and its release
+   note, push and open a PR against `vintasoftware/vinta-slidedeck`. Write the note before you open the PR, as
+   "Release notes" in `AGENTS.md` explains. Hand over the PR link.
 
 ## Deck-level tasks
 
