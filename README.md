@@ -62,8 +62,8 @@ timer, speaker notes, previous/next slides — synced with the deck window) · n
 - **`src/lib/`** — the deck runtime (`@/lib`): navigation, overview, presenter window, capture modes, markdown parser.
 - **[docs/](docs/)** — `team-guide.md` (no-code guide), `foundations.md` (tokens, palette), `layout.md` (slide
   anatomy), `known-issues.md`.
-- **[Releases/](Releases/)** — one release note per pull request, written for the whole team; the
-  practice and the format live in the Pexinho Revisor bot's skills.
+- **[Releases/](Releases/)** — one release note per pull request, written for the whole team. The
+  notes are written outside this repository, from pull requests that are already merged.
 - **[AGENTS.md](AGENTS.md)** — instructions for AI agents (`CLAUDE.md` is a symlink to it).
 - **Agent skills** — `create-deck` (build a deck) and `publish-deck` (share it as an artifact).
 
