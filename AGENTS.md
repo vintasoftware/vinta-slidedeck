@@ -21,11 +21,10 @@ Slide copy is the user's choice: **English or Portuguese**, whichever they ask f
 Portuguese runs longer than English, so check the §8 text limits after writing it.
 
 **Working style: be opportunistic, ask early, write less.**
-
 - **Move with what you have.** Reuse what exists (patterns, `src/samples/` examples, client logos in
   `src/components/elements/Logo/clients.ts`) and fill gaps with clearly fictitious placeholders instead of blocking
   on them.
-- **Ask only questions whose answers change the work**, and ask them _before_ writing: deck language, section
+- **Ask only questions whose answers change the work**, and ask them *before* writing: deck language, section
   sequence, item counts in Figma patterns, anything that would force a rewrite. Batch them in one round, give
   options with a recommended default (use the question tool when available), and skip what you can infer.
 - **Confirm cheaply before building.** Propose the slide outline (one line per slide: pattern + gist) and get an OK
@@ -100,7 +99,7 @@ the README.
 
 **`src/components/CATALOG.md` → "Pattern catalog"**: site look, planning deck, generic, vivid, vivid layouts and the
 Figma "Classic" screens, each with when to use it, main props and limits. Every pattern renders at `/patterns`, and
-its props are in Storybook's _Docs_ tab.
+its props are in Storybook's *Docs* tab.
 
 ## 4. Elements (the atomic base)
 
