@@ -173,16 +173,15 @@ Headings nest by meaning and never skip a level:
 
     # Release: <what the PR does, in one line>
 
-    [Pull request #<number>](<link>), branch `<branch>`, <n> commits.
+    [Pull request #<number>](<link>), branch `<branch>`.
 
     ## Summary
     ## <the project-wide list, named at the end of this section>
     ## <group>
     ### <page or surface name>
 
-The line under the title is one line and carries the pull request: the link with its number, the
-branch in code, and how many commits. Keep it to that shape: it is what a reader follows back to
-the change.
+The line under the title is one line and carries the pull request: the link with its number and
+the branch in code. Keep it to that shape: it is what a reader follows back to the change.
 
 The summary is one short paragraph on how the product is better after this pull request, then one
 bullet per improvement a reader notices, each naming where to see it, up to six. The number

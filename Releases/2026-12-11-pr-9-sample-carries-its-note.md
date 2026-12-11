@@ -1,6 +1,6 @@
 # Release: contributing a sample now carries its release note
 
-[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 7 commits.
+[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`.
 
 ## Summary
 
@@ -34,8 +34,8 @@ anonymized sample deck back to the template.
 and said nothing about the note. It now says the pull request carries the sample and its release
 note, and adds one sentence: write the note on the same branch before opening the pull request.
 The "Release notes" section it points at also changed: the line under a note's title, carrying the
-pull request's number, link and commit count, is now part of the skeleton every note follows, and
-the summary asks for one bullet per improvement, up to six, instead of a floor of three. And a
+pull request's number and link, is now part of the skeleton every note follows, and the summary
+asks for one bullet per improvement, up to six, instead of a floor of three. And a
 pull request whose whole change nobody sees now carries no note, saying so in one line in its
 body.
 
