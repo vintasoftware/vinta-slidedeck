@@ -1,6 +1,6 @@
 # Release: contributing a sample now carries its release note
 
-[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 6 commits.
+[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 7 commits.
 
 ## Summary
 
@@ -16,6 +16,8 @@ the note, and the skill it hands the work to said nothing either. Neither does a
   with the sample.
 - Every release note now carries the pull request on the line under its title, and its summary has
   one bullet per improvement instead of a floor of three.
+- A pull request whose whole change nobody sees carries no note at all, and says so in one line in
+  its body.
 
 ## How the agent builds your deck
 
@@ -32,8 +34,10 @@ anonymized sample deck back to the template.
 and said nothing about the note. It now says the pull request carries the sample and its release
 note, and adds one sentence: write the note on the same branch before opening the pull request.
 The "Release notes" section it points at also changed: the line under a note's title, carrying the
-pull request's number, link and commit count, is now part of the skeleton every note follows. And
-the summary asks for one bullet per improvement, up to six, instead of a floor of three.
+pull request's number, link and commit count, is now part of the skeleton every note follows, and
+the summary asks for one bullet per improvement, up to six, instead of a floor of three. And a
+pull request whose whole change nobody sees now carries no note, saying so in one line in its
+body.
 
 **Why this matters to Vinta:** a sample deck is what the next person opens and copies when they
 build a proposal, so the team is the audience for it arriving. Until now the one pull request this

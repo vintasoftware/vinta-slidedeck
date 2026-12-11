@@ -129,7 +129,8 @@ for team slides only, and a team photo is **never** paired with a client's name 
 
 ## Release notes
 
-Every pull request carries its own release note, written on the same branch and merged with it.
+Every pull request that changes something a reader sees carries its own release note, written
+on the same branch and merged with it.
 The note is for the whole team, most of whom will not read the diff: it says what changed, where
 to look, and why the change is worth it.
 
@@ -150,6 +151,9 @@ Each changed file belongs to something a reader sees. The table and the list at 
 section say how that mapping works here, and which files are left out because no reader sees
 them. Tests, build configuration, dependency bumps and refactors with no change in behavior are
 always out.
+
+When everything a pull request changes is on that list, it carries no note. Say so in one line
+in the pull request body, so the absence is a decision and not an oversight.
 
 What a reader does see but that belongs to no single page goes in a list right after the summary,
 one line each, said as what someone notices. Never the name of a component, a file, a tool or a
