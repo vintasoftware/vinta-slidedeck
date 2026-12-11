@@ -141,9 +141,12 @@ Write the note in English, like everything else in this repository.
 While you prepare the pull request, before you open it. The note covers everything the branch
 carries, including what is not committed yet.
 
-Save it as `Releases/<YYYY-MM-DD>-pr-<number>-<topic>.md`. The date is the day you write the note,
-not the day it merges: the merge has not happened yet. Without an open pull request, use the
-branch name in place of `pr-<number>` and rename the file once the pull request exists.
+Save it as `Releases/<YYYY-MM-DD>-<topic>.md`. The date is the day you write the note, not the
+day it merges: the merge has not happened yet. The name carries no pull request number: the
+number does not exist while you are writing, and nothing reads it from the file name.
+
+Notes written before this change keep the names and the lines they have. Nothing is renamed or
+rewritten.
 
 ### What goes in
 
