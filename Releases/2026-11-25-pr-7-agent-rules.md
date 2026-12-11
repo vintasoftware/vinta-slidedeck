@@ -1,6 +1,6 @@
 # Release: as regras que o agente segue para montar um deck passam a morar no repositório
 
-[Pedido de revisão #7](https://github.com/vintasoftware/vinta-slidedeck/pull/7), branch `claude/drop-deprecated-refs`, 2 commits.
+[Pedido de revisão #7](https://github.com/vintasoftware/vinta-slidedeck/pull/7), 2 commits.
 
 ## Resumo
 
@@ -43,7 +43,7 @@ cópia do template; e que o agente não publica nada nem mexe no GitHub sem voc�
 receita do deck do começo ao fim — escolher o template, escrever os slides, conferir no tamanho real,
 entregar como link — e a sequência típica de uma proposta comercial.
 
-**Por que importa para a Vinta:** este repositório é o molde de onde sai toda apresentação da Vinta,
+**Por que é estratégico para a Vinta:** este repositório é o molde de onde sai toda apresentação da Vinta,
 e cada deck é uma cópia dele. A regra escrita aqui viaja junto com cada cópia: qualquer pessoa do
 time, em qualquer deck novo, recebe a mesma marca, a mesma sequência de proposta e a mesma garantia
 de que nenhum dado real de cliente entra nos slides.
@@ -53,10 +53,13 @@ de que nenhum dado real de cliente entra nos slides.
 **Onde ver:** as skills `create-deck` e `publish-deck`, que o Claude Code usa quando você pede um
 deck ou pede para publicar.
 
+**Para que serve:** são os dois passo a passo que o agente segue para montar o deck do começo ao
+fim e para entregar a apresentação como um link pronto para mandar ao cliente.
+
 **O que mudou:** as duas diziam que tinham sido trazidas do projeto antigo. A frase saiu: ela não
 ajudava quem lê e mandava procurar um projeto que não é mais o nosso.
 
-**Por que importa para a Vinta:** são as duas instruções que uma pessoa de vendas aciona para ter o
+**Por que é estratégico para a Vinta:** são as duas instruções que uma pessoa de vendas aciona para ter o
 deck pronto e o link na mão; quanto menos ruído nelas, menos chance de o agente sair do caminho.
 
 ## Guias e documentação
@@ -71,7 +74,7 @@ coisas.
 **O que mudou:** o parágrafo de abertura descrevia o sistema passando pelo nome do projeto antigo.
 Agora diz direto o que ele é. A lista de "onde ficam as coisas" ganhou a linha das regras do agente.
 
-**Por que importa para a Vinta:** é por essa página que entra quem vai criar o primeiro deck, e
+**Por que é estratégico para a Vinta:** é por essa página que entra quem vai criar o primeiro deck, e
 também parceiros e gente de fora a quem mostramos o sistema. A abertura precisa falar do que temos
 hoje, não da história de como chegamos aqui.
 
@@ -89,7 +92,7 @@ procurar lá os detalhes — inclusive dois ponteiros para um arquivo que não e
 um aponta para o arquivo certo deste repositório: o catálogo de templates, o guia de escrever slides
 e a galeria de templates.
 
-**Por que importa para a Vinta:** quem usa o sistema sem programar aprende por esses guias. Um
+**Por que é estratégico para a Vinta:** quem usa o sistema sem programar aprende por esses guias. Um
 caminho que não leva a lugar nenhum custa uma pergunta no Slack e um deck que atrasa.
 
 ---
