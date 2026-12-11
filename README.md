@@ -62,6 +62,8 @@ timer, speaker notes, previous/next slides — synced with the deck window) · n
 - **`src/lib/`** — the deck runtime (`@/lib`): navigation, overview, presenter window, capture modes, markdown parser.
 - **[docs/](docs/)** — `team-guide.md` (no-code guide), `foundations.md` (tokens, palette), `layout.md` (slide
   anatomy), `known-issues.md`.
+- **[Releases/](Releases/)** — one release note per pull request, written for the whole team. Each
+  note is written together with the pull request it describes and ships in the same branch.
 - **[AGENTS.md](AGENTS.md)** — instructions for AI agents (`CLAUDE.md` is a symlink to it).
 - **Agent skills** — `create-deck` (build a deck) and `publish-deck` (share it as an artifact).
 
