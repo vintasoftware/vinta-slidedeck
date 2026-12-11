@@ -2,7 +2,8 @@ name: Template cleanup
 
 # When a new repository is created from this template, rename the project to
 # match the new repo name (package.json, index.html <title>, README heading),
-# commit the result, and delete this workflow so it never runs again.
+# drop the template's own release notes, commit the result, and delete this
+# workflow so it never runs again.
 #
 # It is guarded to never modify the template repository itself.
 
@@ -31,6 +32,9 @@ jobs:
 
       - name: Remove this workflow so it runs only once
         run: rm -f .github/workflows/template-cleanup.yml
+
+      - name: Remove the template's release notes, which describe the template and not this deck
+        run: rm -rf Releases
 
       - name: Commit changes
         run: |
