@@ -145,9 +145,10 @@ branch name in place of `pr-<number>` and rename the file once the pull request 
 
 ### What goes in
 
-Each changed file belongs to something a reader sees. The table at the end of this section says
-how that mapping works here, and which files are left out because no reader sees them. Tests,
-build configuration, dependency bumps and refactors with no change in behavior are always out.
+Each changed file belongs to something a reader sees. The table and the list at the end of this
+section say how that mapping works here, and which files are left out because no reader sees
+them. Tests, build configuration, dependency bumps and refactors with no change in behavior are
+always out.
 
 What a reader does see but that belongs to no single page goes in a list right after the summary,
 one line each, said as what someone notices. Never the name of a component, a file, a tool or a
