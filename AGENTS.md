@@ -78,7 +78,8 @@ from `src/components/tokens.css`), color by semantic role, text scale and compos
    `src/samples/<Name>.stories.tsx` (title `Samples/<Name>`), with every client name, logo, client image, person,
    contact, price, real number, date and internal project name replaced by fictional content (never PHI; team photos
    only per §8). Keep the structure and pattern choices, show the user what changed, then open a PR from a new branch
-   off `main` with only the sample. Steps in the `create-deck` skill.
+   off `main` with only the sample. Steps in the `create-deck` skill. Write its release note on the same branch
+   before you open the PR, as "Release notes" below explains.
 
 Typical sales deck sequence (site look): `SlideCover` → `SlideAgenda` → `SlideStoryStats` (who we are) →
 `SlideIconCards` (what we heard) → `SlideVsTable` / `SlideServiceMenu` (why us, what we do) → `SlideStepPath` +
