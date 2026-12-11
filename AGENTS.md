@@ -141,9 +141,12 @@ Write the note in English, like everything else in this repository.
 While you prepare the pull request, before you open it. The note covers everything the branch
 carries, including what is not committed yet.
 
-Save it as `Releases/<YYYY-MM-DD>-pr-<number>-<topic>.md`. The date is the day you write the note,
-not the day it merges: the merge has not happened yet. Without an open pull request, use the
-branch name in place of `pr-<number>` and rename the file once the pull request exists.
+Save it as `Releases/<YYYY-MM-DD>-<topic>.md`. The date is the day you write the note, not the
+day it merges: the merge has not happened yet. The name carries no pull request number: the
+number does not exist while you are writing, and nothing reads it from the file name.
+
+Notes written before this change keep the names and the lines they have. Nothing is renamed or
+rewritten.
 
 ### What goes in
 
@@ -173,15 +176,17 @@ Headings nest by meaning and never skip a level:
 
     # Release: <what the PR does, in one line>
 
-    [Pull request #<number>](<link>), branch `<branch>`.
+    Branch `<branch>`.
 
     ## Summary
     ## <the project-wide list, named at the end of this section>
     ## <group>
     ### <page or surface name>
 
-The line under the title is one line and carries the pull request: the link with its number and
-the branch in code. Keep it to that shape: it is what a reader follows back to the change.
+The line under the title is one line and carries the branch the change was made on, in code.
+Keep it to that shape: it is what ties the note to its pull request, which is looked up from
+the branch when the note is published. The number and the link are not written here, because
+neither exists while you are writing the note.
 
 The summary is one short paragraph on how the product is better after this pull request, then one
 bullet per improvement a reader notices, each naming where to see it, up to six. The number
