@@ -1,102 +1,101 @@
-# Release: the rules the agent follows to build a deck now live in the repository
+# Release: as regras que o agente segue para montar um deck passam a morar no repositório
 
-[Pull request #7](https://github.com/vintasoftware/vinta-slidedeck/pull/7), 2 commits.
+[Pedido de revisão #7](https://github.com/vintasoftware/vinta-slidedeck/pull/7), 2 commits.
 
-## Summary
+## Resumo
 
-Opening Claude Code in this repository and asking for a presentation was a matter of luck: Vinta's
-rules for building a deck — talk to you in Portuguese, build the slides from the ready-made
-templates, never invent a colour or a font, never use real client data — were written down nowhere
-inside it. They had been left behind in the old copy of the project. They are now in the
-repository, in a file every AI agent reads on its own when it opens the folder.
+Quem abria o Claude Code neste repositório e pedia uma apresentação dependia da sorte: as regras da
+Vinta para montar um deck — conversar em português, montar os slides a partir dos templates prontos,
+não inventar cor nem fonte, nunca usar dado real de cliente — não estavam escritas em lugar nenhum
+aqui dentro. Tinham ficado para trás, na cópia antiga do projeto. Agora estão no repositório, em um
+arquivo que todo agente de IA lê sozinho ao abrir a pasta.
 
-In the same move, the guides stopped sending the reader after files that no longer exist here.
-Anyone who followed one of those trails ended up nowhere.
+No mesmo movimento, os guias pararam de mandar o leitor procurar arquivos que não existem mais neste
+repositório. Quem seguia um desses caminhos não chegava a lugar nenhum.
 
-- Asking for a deck in this repository already comes with Vinta's rules applied, with nobody having
-  to repeat them in the request
-- Every link inside the guides leads to a file that exists here
-- The opening text of the README and of the guides no longer names the old project
+- Pedir um deck neste repositório já vem com as regras da Vinta aplicadas, sem ninguém precisar
+  repetir nada no pedido
+- Todo link dentro dos guias leva a um arquivo que existe aqui
+- O texto de abertura do README e dos guias não cita mais o projeto antigo
 
-## Improvements across every deck
+## Melhorias em todos os decks
 
-- The agent opens the conversation in Portuguese and follows the usual shape of a Vinta sales
-  proposal without you having to ask.
-- The agent does not publish the deck or touch GitHub on its own: it waits for you to ask.
-- No guide in the repository sends you after a file that is not here.
+- O agente começa a conversa em português e segue a sequência típica de uma proposta comercial da
+  Vinta sem que você precise pedir.
+- O agente não publica o deck nem mexe no GitHub por conta própria: espera você pedir.
+- Nenhum guia do repositório manda mais procurar um arquivo que não está aqui.
 
-## How the agent builds your deck
+## Como o agente monta o deck
 
-### Vinta's rules for a deck
+### As regras da Vinta para um deck
 
-**Where to look:** `AGENTS.md`, at the root of the repository (`CLAUDE.md` is the same file under
-another name, so that Claude Code finds it).
+**Onde ver:** `AGENTS.md`, na raiz do repositório (`CLAUDE.md` é o mesmo arquivo com outro nome, para
+o Claude Code encontrar).
 
-**What it is for:** it is what any AI agent reads before touching the repository. It sets how the
-agent talks to you and how it builds the presentation.
+**Para que serve:** é o que qualquer agente de IA lê antes de mexer no repositório. Define como ele
+conversa com você e como ele monta a apresentação.
 
-**What changed:** the file did not exist. It now says that the agent talks to you in Portuguese and
-writes in English in the repository; that the slides come from the ready-made templates, written in
-markdown where possible; that colour, font and spacing may only come from the design system, never
-invented; that slide data is always fictional and never patient data; that each deck lives in its
-own copy of the template; and that the agent publishes nothing and touches no GitHub without you
-asking. It also carries the recipe for a deck from start to finish — pick the template, write the
-slides, check them at full size, hand it over as a link — and the usual shape of a sales proposal.
+**O que mudou:** o arquivo não existia. Agora ele diz que o agente fala com você em português e
+escreve no repositório em inglês; que os slides saem dos templates prontos, de preferência escritos
+em markdown; que cor, fonte e espaçamento só podem vir do sistema de design, nunca inventados; que
+os dados dos slides são sempre fictícios e nunca dados de paciente; que cada deck vive na sua própria
+cópia do template; e que o agente não publica nada nem mexe no GitHub sem você pedir. Também traz a
+receita do deck do começo ao fim — escolher o template, escrever os slides, conferir no tamanho real,
+entregar como link — e a sequência típica de uma proposta comercial.
 
-**Why this is strategic for Vinta:** this repository is the mould every Vinta presentation comes
-out of, and each deck is a copy of it. A rule written here travels with every copy: anyone on the
-team, in any new deck, gets the same brand, the same proposal sequence and the same guarantee that
-no real client data reaches the slides.
+**Por que é estratégico para a Vinta:** este repositório é o molde de onde sai toda apresentação da Vinta,
+e cada deck é uma cópia dele. A regra escrita aqui viaja junto com cada cópia: qualquer pessoa do
+time, em qualquer deck novo, recebe a mesma marca, a mesma sequência de proposta e a mesma garantia
+de que nenhum dado real de cliente entra nos slides.
 
-### The build and publish instructions
+### As instruções de montar e publicar o deck
 
-**Where to look:** the `create-deck` and `publish-deck` skills, which Claude Code uses when you ask
-for a deck or ask to publish one.
+**Onde ver:** as skills `create-deck` e `publish-deck`, que o Claude Code usa quando você pede um
+deck ou pede para publicar.
 
-**What it is for:** they are the two step-by-step guides the agent follows to build the deck from
-start to finish and to hand the presentation over as a link ready to send to a client.
+**Para que serve:** são os dois passo a passo que o agente segue para montar o deck do começo ao
+fim e para entregar a apresentação como um link pronto para mandar ao cliente.
 
-**What changed:** both said they had been brought over from the old project. The sentence is gone:
-it did not help the reader, and it sent them after a project that is no longer ours.
+**O que mudou:** as duas diziam que tinham sido trazidas do projeto antigo. A frase saiu: ela não
+ajudava quem lê e mandava procurar um projeto que não é mais o nosso.
 
-**Why this is strategic for Vinta:** these are the two instructions someone in sales triggers to
-get the deck finished and the link in hand; the less noise in them, the less chance the agent
-wanders off the path.
+**Por que é estratégico para a Vinta:** são as duas instruções que uma pessoa de vendas aciona para ter o
+deck pronto e o link na mão; quanto menos ruído nelas, menos chance de o agente sair do caminho.
 
-## Guides and documentation
+## Guias e documentação
 
-### The repository's front page
+### A página de abertura do repositório
 
-**Where to look:** `README.md`, the first screen for anyone who opens the repository on GitHub.
+**Onde ver:** `README.md`, a primeira tela de quem abre o repositório no GitHub.
 
-**What it is for:** it explains in a few minutes what the system is, how to start a deck and where
-things are.
+**Para que serve:** explica em poucos minutos o que o sistema é, como começar um deck e onde ficam as
+coisas.
 
-**What changed:** the opening paragraph described the system by way of the old project's name. It
-now says directly what it is. The "where things are" list gained the line for the agent rules.
+**O que mudou:** o parágrafo de abertura descrevia o sistema passando pelo nome do projeto antigo.
+Agora diz direto o que ele é. A lista de "onde ficam as coisas" ganhou a linha das regras do agente.
 
-**Why this is strategic for Vinta:** this page is the way in for whoever is about to create their
-first deck, and also for partners and outsiders we show the system to. The opening has to speak
-about what we have today, not about how we got here.
+**Por que é estratégico para a Vinta:** é por essa página que entra quem vai criar o primeiro deck, e
+também parceiros e gente de fora a quem mostramos o sistema. A abertura precisa falar do que temos
+hoje, não da história de como chegamos aqui.
 
-### The design system's reference guides
+### Os guias de referência do sistema de design
 
-**Where to look:** the team guide (`docs/team-guide.md`), the template catalog
-(`src/components/CATALOG.md`), the visual foundations (`docs/foundations.md`), the slide anatomy
-(`docs/layout.md`) and the known issues (`docs/known-issues.md`).
+**Onde ver:** o guia do time (`docs/team-guide.md`), o catálogo de templates
+(`src/components/CATALOG.md`), as fundações visuais (`docs/foundations.md`), a anatomia do slide
+(`docs/layout.md`) e os problemas conhecidos (`docs/known-issues.md`).
 
-**What it is for:** these are the pages someone in sales or design opens to find out which template
-to use, which colours exist and what is already known not to work.
+**Para que serve:** são as páginas que alguém de vendas ou de design abre para saber qual template
+usar, que cores existem e o que já se sabe que não funciona.
 
-**What changed:** several passages described the content as "brought over from the old project" and
-sent the reader there for the details — including two pointers to a file that did not exist here.
-Each one now points at the right file in this repository: the template catalog, the guide to
-writing slides and the template gallery.
+**O que mudou:** vários trechos descreviam o conteúdo como "trazido do projeto antigo" e mandavam
+procurar lá os detalhes — inclusive dois ponteiros para um arquivo que não existia aqui. Agora cada
+um aponta para o arquivo certo deste repositório: o catálogo de templates, o guia de escrever slides
+e a galeria de templates.
 
-**Why this is strategic for Vinta:** the people who use the system without coding learn it through
-these guides. A trail that leads nowhere costs a question on Slack and a deck that runs late.
+**Por que é estratégico para a Vinta:** quem usa o sistema sem programar aprende por esses guias. Um
+caminho que não leva a lugar nenhum custa uma pergunta no Slack e um deck que atrasa.
 
 ---
 
-Changes with no effect on anyone using the repository, left out of this note: comments inside the
-code, the Storybook configuration and the scripts, which named the old project.
+Mudanças sem efeito para quem usa o repositório, fora desta nota: comentários dentro do código, da
+configuração do Storybook e dos scripts, que citavam o projeto antigo.
