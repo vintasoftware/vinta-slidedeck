@@ -187,7 +187,7 @@ form, with these labels verbatim:
 
     **What changed:** <two to four sentences: what a reader sees now>
 
-    **Why this matters to Vinta:** <one or two sentences: the business reason — trust, the
+    **Why this matters to Vinta:** <one or two sentences on the business reason: trust, the
     healthcare and Medplum positioning, search, conversion, accuracy, confidentiality>
 
 When the branch deliberately leaves something out of the note, close with one line so the reader
@@ -201,8 +201,8 @@ Then read the note once, as someone from Sales would.
 
 There are no visitors and no URLs here. The reader is someone on the team who builds decks with
 this repository, and what they see is a slide template, a command they run, the deck they publish,
-and what the agent does when they ask for a deck. Each section carries **Where to look:** — a
-command and a screen — in place of **URL:**, and the rule about linking production URLs does not
+and what the agent does when they ask for a deck. Each section carries **Where to look:** (a
+command and a screen) in place of **URL:**, and the rule about linking production URLs does not
 apply here, since nothing in this repository is published as a web page.
 
 | Changed file                                                                                                                                                   | What the reader sees                                                                           |
@@ -223,7 +223,7 @@ apply here, since nothing in this repository is published as a web page.
 Skills, `docs/`, `scripts/` and `AGENTS.md` count as visible here, unlike on a website: they are
 how most of the team uses this repository.
 
-### Left out — nothing the reader sees
+### Left out: nothing the reader sees
 
 Tests and fixtures, `.storybook/` config, `tsconfig*`, `vite.config.ts`, `vitest.config.ts`,
 dependency bumps, `.github/workflows/`, code comments, and refactors with no change in behavior.
