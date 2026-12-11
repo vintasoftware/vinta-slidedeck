@@ -21,10 +21,11 @@ Slide copy is the user's choice: **English or Portuguese**, whichever they ask f
 Portuguese runs longer than English, so check the §8 text limits after writing it.
 
 **Working style: be opportunistic, ask early, write less.**
+
 - **Move with what you have.** Reuse what exists (patterns, `src/samples/` examples, client logos in
   `src/components/elements/Logo/clients.ts`) and fill gaps with clearly fictitious placeholders instead of blocking
   on them.
-- **Ask only questions whose answers change the work**, and ask them *before* writing: deck language, section
+- **Ask only questions whose answers change the work**, and ask them _before_ writing: deck language, section
   sequence, item counts in Figma patterns, anything that would force a rewrite. Batch them in one round, give
   options with a recommended default (use the question tool when available), and skip what you can infer.
 - **Confirm cheaply before building.** Propose the slide outline (one line per slide: pattern + gist) and get an OK
@@ -99,7 +100,7 @@ the README.
 
 **`src/components/CATALOG.md` → "Pattern catalog"**: site look, planning deck, generic, vivid, vivid layouts and the
 Figma "Classic" screens, each with when to use it, main props and limits. Every pattern renders at `/patterns`, and
-its props are in Storybook's *Docs* tab.
+its props are in Storybook's _Docs_ tab.
 
 ## 4. Elements (the atomic base)
 
@@ -125,3 +126,128 @@ pattern or a sample; `npm run sync-harness` after changing a token.
 **`src/components/CATALOG.md` → "Content and asset limits"**: Figma pattern slots, embedded SVG art, text limits
 per slot and usable height. **Team photos** (`/assets/team/<key>.webp`) are real Vinta people: studio portraits are
 for team slides only, and a team photo is **never** paired with a client's name (quotes, cases).
+
+## Release notes
+
+Every pull request carries its own release note, written on the same branch and merged with it.
+The note is for the whole team, most of whom will not read the diff: it says what changed, where
+to look, and why the change is worth it.
+
+Write the note in English, like everything else in this repository.
+
+### When
+
+While you prepare the pull request, before you open it. The note covers everything the branch
+carries: the commits since `origin/main` and anything not yet committed in the worktree. Collect
+it with `git log --reverse --format='=== %h %s%n%b' origin/main..HEAD`,
+`git diff --name-status origin/main...HEAD`, `git status --short` and `git diff HEAD`.
+
+### Where
+
+`Releases/<YYYY-MM-DD>-pr-<number>-<topic>.md`.
+
+The date is the day you write the note, not the day it merges: the merge has not happened yet.
+Without an open pull request, use the branch name in place of `pr-<number>` and rename the file
+once the pull request exists.
+
+### What goes in
+
+Each changed file belongs to something a reader sees. The table at the end of this section says
+how that mapping works here.
+
+Leave out of the note anything the reader does not see. That list is specific to this repository
+and is at the end of this section. Tests, build configuration, dependency bumps and refactors with
+no change in behavior are always out.
+
+What a reader does see but that belongs to no single page goes in a list right after the summary,
+one line each, said as what someone notices. Never the name of a component, a file, a tool or a
+policy.
+
+A change that reaches many things at once (a template, a shared component, a field every entry
+gained) gets one section, with one example; the sections that follow say only what is particular
+to each.
+
+### Structure
+
+Headings nest by meaning and never skip a level:
+
+    # Release: <what the PR does, in one line>
+
+    ## Summary
+    ## <the site-wide list, named at the end of this section>
+    ## <group>
+    ### <page or surface name>
+
+A label inside a section is a bold paragraph, not a heading, and a heading is never bold text
+standing alone. Each section reads exactly in this form, with these labels verbatim:
+
+    ### <page or surface name>
+
+    **URL:** <the production URL>
+
+    **What the page is for:** <one or two sentences: who it is for and what it should get them to do>
+
+    **What changed:** <two to four sentences: what a reader sees now>
+
+    **Why this matters to Vinta:** <one or two sentences: the business reason — trust, the
+    healthcare and Medplum positioning, search, conversion, accuracy, confidentiality>
+
+The summary is one short paragraph on how the product is better after this pull request, then
+three to six bullets, one per improvement a reader notices, each naming where to see it. It leads
+with what is new to the eye before corrections and copy.
+
+When the branch deliberately leaves something out of the note, close with one line so the reader
+knows it was not forgotten:
+
+    Changes with no effect for users, left out of this note: ...
+
+### Links
+
+Every page named anywhere in the text is a link to its production URL, never a bare route
+(`/clients`), a pattern (`/clients/<slug>`), a repository path or a link to a file: those turn
+into links to files in the repository, which lead nowhere.
+
+### Before you open the pull request
+
+- `grep -n '^#' Releases/<file>` prints the outline: one `#`, then `##` and `###` only, every
+  `###` under a group, no level skipped.
+- `grep -nE '(^|[^a-zA-Z0-9./:\[(-])/[a-z][a-z0-9/_-]*' Releases/<file>` prints nothing.
+- Every URL in the note is a route the branch builds.
+- Run the project formatter on the file, then read the note once as someone from Sales would.
+
+### What a changed file maps to
+
+There are no visitors and no URLs here. The reader is someone on the team who builds decks with
+this repository, and what they see is a slide template, a command they run, the deck they publish,
+and what the agent does when they ask for a deck. Each section carries **Where to look:** — a
+command and a screen — in place of **URL:**.
+
+| Changed file                                                                                                                                                   | What the reader sees                                                                           |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `src/components/patterns/<Pattern>/` and its story                                                                                                             | the template at `/patterns` and its card in the gallery (`npm run gallery`)                    |
+| `src/components/elements/<Element>/`                                                                                                                           | every template that renders it: name the ones where the change shows                           |
+| `src/components/tokens.css`, `src/foundations/`                                                                                                                | the look of every slide: color, type, spacing                                                  |
+| `public/assets/<pattern\|team\|clients>/`, `src/components/elements/Logo/clients.ts`                                                                           | what shows up inside a slide: a client logo now available, a team photo recut                  |
+| `src/lib/`, `src/App.tsx`                                                                                                                                      | how the deck behaves while presenting: navigation, overview, presenter window, markdown slides |
+| `scripts/build-deck.mjs`, `src/artifact/`                                                                                                                      | the published deck: whether the build succeeds, and what the link shows and weighs             |
+| `scripts/export-deck.mjs`, `render-clip.mjs`, `gallery*.mjs`, `team-photos.mjs`, `init.mjs`, `sync-harness.mjs`                                                | `npm run <command>`: what the person gets when they run it                                     |
+| `.agents/skills/create-deck/`, `.agents/skills/publish-deck/`                                                                                                  | what happens when someone asks for a deck, or asks to publish it                               |
+| `AGENTS.md`, `CLAUDE.md`                                                                                                                                       | the rules the agent follows while building your deck                                           |
+| `README.md`, `docs/team-guide.md`, `AUTHORING.md`, `MARKDOWN.md`, `src/components/CATALOG.md`, `docs/foundations.md`, `docs/layout.md`, `docs/known-issues.md` | the page someone opens to learn how to do something                                            |
+| `src/samples/<Name>.stories.tsx`                                                                                                                               | the sample deck at `/samples` and in the gallery                                               |
+| `src/slides/`                                                                                                                                                  | the starter deck at `/` on a fresh copy of the template                                        |
+
+Skills, `docs/`, `scripts/` and `AGENTS.md` count as visible here, unlike on a website: they are
+how most of the team uses this repository.
+
+### Left out — nothing the reader sees
+
+Tests and fixtures, `.storybook/` config, `tsconfig*`, `vite.config.ts`, `vitest.config.ts`,
+dependency bumps, `.github/workflows/`, code comments, and refactors with no change in behavior.
+
+### Groups, in this order (skip a group with nothing in it)
+
+Slide templates, The look, Presenting the deck, Publishing and exporting, How the agent builds
+your deck, Guides and documentation, Examples.
+
+The project-wide list is **Improvements across every deck**.
