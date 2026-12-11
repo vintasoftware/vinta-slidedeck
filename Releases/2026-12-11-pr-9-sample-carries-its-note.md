@@ -1,6 +1,6 @@
 # Release: contributing a sample now carries its release note
 
-[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 5 commits.
+[Pull request #9](https://github.com/vintasoftware/vinta-slidedeck/pull/9), branch `felipefarias/sample-pr-carries-its-note`, 6 commits.
 
 ## Summary
 
@@ -14,6 +14,8 @@ the note, and the skill it hands the work to said nothing either. Neither does a
   opens: step 7 of the deck recipe says so, in `AGENTS.md`.
 - The step the agent actually runs says it too: the `create-deck` skill commits the note together
   with the sample.
+- Every release note now carries the pull request on the line under its title, and its summary has
+  one bullet per improvement instead of a floor of three.
 
 ## How the agent builds your deck
 
@@ -27,9 +29,11 @@ the only place in it that tells the agent to open a pull request, at the end of 
 anonymized sample deck back to the template.
 
 **What changed:** step 7 ended at "open a PR from a new branch off `main` with only the sample",
-and said nothing about the note. It now adds one sentence: write the release note on the same
-branch before opening the pull request. The sentence points at the "Release notes" section further
-down instead of repeating what that section already says.
+and said nothing about the note. It now says the pull request carries the sample and its release
+note, and adds one sentence: write the note on the same branch before opening the pull request.
+The "Release notes" section it points at also changed: the line under a note's title, carrying the
+pull request's number, link and commit count, is now part of the skeleton every note follows. And
+the summary asks for one bullet per improvement, up to six, instead of a floor of three.
 
 **Why this matters to Vinta:** a sample deck is what the next person opens and copies when they
 build a proposal, so the team is the audience for it arriving. Until now the one pull request this
